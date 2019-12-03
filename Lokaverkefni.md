@@ -13,3 +13,6 @@ https://github.com/BHB2187/verk1lokaverk/blob/master/20191203_214759_1_1_3.mp4
 
 ## Kóði
 https://github.com/BHB2187/verk1lokaverk/blob/master/sketch_nov27a/sketch_nov27a.ino
+
+## Dagbók
+
