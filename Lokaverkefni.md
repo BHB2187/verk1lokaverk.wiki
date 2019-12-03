@@ -3,6 +3,13 @@
 ## Skýrsla
 #### Kláraði allt verkefnið heima 12/03/2019
 
+## Efnalisti
+#### arduino
+#### servo motor
+#### blað og litir
+#### snúra
+#### censor
+
 ## Video
 #### Ég þurfti að skipta videoinu í þrennt því annars gat ég ekki uploadað því á github
 https://github.com/BHB2187/verk1lokaverk/blob/master/20191203_214759_1_1_1.mp4
